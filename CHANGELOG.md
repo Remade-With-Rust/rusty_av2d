@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.3.2](https://github.com/Remade-With-Rust/rusty_av2d/compare/rusty_av2d-v0.3.1...rusty_av2d-v0.3.2) - 2026-12-05
+
+### Other
+
+- 3,904 active installs
+- 3,880 active installs
+- 3,666 active installs
+
 ## [0.3.1](https://github.com/Remade-With-Rust/rusty_av2d/compare/rusty_av2d-v0.3.0...rusty_av2d-v0.3.1) - 2026-11-23
 
 ### Fixed
